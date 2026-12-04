@@ -31,6 +31,7 @@ CASES = [
     ("key 3, digits and symbols are kept", "3", "DNA: ATG-GCC x 42"),
     ("key 5", "5", "ExPiaLiDoCiouS"),
     ("key 17", "17", "SuperCaliFragiLisTic"),
+    ("key 0 (nothing changes)", "0", "Hello, World!"),
     ("key 26 (a full turn: nothing changes)", "26", "Hello"),
     ("key 27 (same as key 1)", "27", "Hello, World!"),
     ("key 100 (same as key 22)", "100", "Bioinformatics"),
@@ -53,6 +54,7 @@ BONUS_CASES = [
     ("key 13 -r (example of the instructions)", "13", "Uv gurer!"),
     ("key 19 -r", "19", "Ab maxkx!"),
     ("key 1 -r on a and A (back to z and Z)", "1", "Aa"),
+    ("key 27 -r (same as key 1 -r)", "27", "Ifmmp, Xpsme!"),
 ]
 
 # Bonus, invalid command lines.
@@ -60,6 +62,7 @@ BONUS_USAGE_CASES = [
     ("another flag than -r", ["13", "-x"]),
     ("-r without key", ["-r"]),
     ("-r before the key", ["-r", "13"]),
+    ("-r given twice", ["13", "-r", "-r"]),
 ]
 
 # Text typed when the program is NOT supposed to ask anything:
