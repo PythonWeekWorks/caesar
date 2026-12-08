@@ -6,7 +6,7 @@ program prints and tries to explain what is wrong.
 
 Run the tests from the exercise folder with:
 
-    python test_caesar.py
+    python check_caesar.py
 """
 
 import os

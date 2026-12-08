@@ -110,7 +110,7 @@ Any other second argument (e.g. `python caesar.py 13 -x`) prints the usage messa
 Test your program from the exercise folder with:
 
 ```bash
-python test_caesar.py
+python check_caesar.py
 ```
 
 (use `python3` instead of `python` if that is how you run Python on your computer).
